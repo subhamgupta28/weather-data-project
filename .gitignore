@@ -1,0 +1,7 @@
+
+# Ignore Airflow logs and dags
+airflow/logs/
+.venv
+.airflow
+api-request/__pycache__/
+api-request/.venv

@@ -1,0 +1,49 @@
+airflow_dbt:
+  outputs:
+    dev:
+      dbname: weather_data
+      host: postgres
+      pass: root
+      port: 5432
+      schema: dev
+      threads: 2
+      type: postgres
+      user: root
+  target: dev
+weather_project:
+  outputs:
+    dev:
+      dbname: weather_data
+      host: postgres
+      password: root
+      port: 5432
+      schema: dev
+      threads: 2
+      type: postgres
+      user: root
+  target: dev
+
+weather_pipeline:
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      port: 5432
+      user: root
+      password: root
+      dbname: weather_data
+      schema: dev
+      threads: 4
+    
+      
+ 
+    prod:
+      type: postgres
+      host: postgres
+      port: 5432
+      user: root
+      password: root
+      dbname: weather_data
+      schema: dev
+      threads: 8
+  target: dev

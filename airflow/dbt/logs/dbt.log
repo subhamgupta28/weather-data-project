@@ -1,0 +1,128 @@
+[0m10:46:16.793949 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffefc610590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffefc610890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffefc613f90>]}
+
+
+============================== 10:46:16.803389 | 62ef42bc-7d55-45be-a702-6a1d14f54813 ==============================
+[0m10:46:16.803389 [info ] [MainThread]: Running with dbt=1.9.10
+[0m10:46:16.804324 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'no_print': 'None', 'fail_fast': 'False', 'invocation_command': 'dbt init', 'use_colors': 'True', 'profiles_dir': '/root/.dbt', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'warn_error': 'None', 'empty': 'None', 'log_format': 'default', 'static_parser': 'True', 'log_path': 'logs', 'debug': 'False', 'indirect_selection': 'eager', 'target_path': 'None', 'quiet': 'False'}
+[0m10:46:16.820494 [warn ] [MainThread]: [ConfigFolderDirectory]: Unable to parse logging event dictionary. Failed to parse dir field: expected string or bytes-like object, got 'PosixPath'.. Dictionary: {'dir': PosixPath('/root/.dbt')}
+[0m10:46:16.821160 [info ] [MainThread]: Creating dbt configuration folder at 
+[0m10:46:53.121955 [debug] [MainThread]: Starter project path: /usr/local/lib/python3.11/site-packages/dbt/include/starter_project
+[0m10:46:53.127120 [info ] [MainThread]: 
+Your new dbt project "airflow_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:46:53.128322 [info ] [MainThread]: Setting up your profile.
+[0m10:48:39.157968 [info ] [MainThread]: Profile airflow_dbt written to /root/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m10:48:39.161411 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 142.42494, "process_in_blocks": "584", "process_kernel_time": 0.131675, "process_mem_max_rss": "108704", "process_out_blocks": "416", "process_user_time": 1.608032}
+[0m10:48:39.162525 [debug] [MainThread]: Command `dbt init` succeeded at 10:48:39.162308 after 142.43 seconds
+[0m10:48:39.163141 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffefc620dd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff015690d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffefd13f690>]}
+[0m10:48:39.163764 [debug] [MainThread]: Flushing usage events
+[0m10:48:41.069709 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:48:49.926196 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff78ea1f90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff75f13410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff75d78f10>]}
+
+
+============================== 10:48:49.930387 | 104e7619-dad9-4665-ac7e-0e390c534817 ==============================
+[0m10:48:49.930387 [info ] [MainThread]: Running with dbt=1.9.10
+[0m10:48:49.931244 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'log_cache_events': 'False', 'invocation_command': 'dbt debug', 'debug': 'False', 'use_experimental_parser': 'False', 'log_format': 'default', 'indirect_selection': 'eager', 'version_check': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'no_print': 'None', 'empty': 'None', 'target_path': 'None', 'introspect': 'True', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True', 'partial_parse': 'True', 'profiles_dir': '/root/.dbt', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'log_path': 'logs'}
+[0m10:48:49.943620 [info ] [MainThread]: dbt version: 1.9.10
+[0m10:48:49.944341 [info ] [MainThread]: python version: 3.11.15
+[0m10:48:49.944784 [info ] [MainThread]: python path: /usr/local/bin/python3.11
+[0m10:48:49.945363 [info ] [MainThread]: os info: Linux-6.12.75+rpt-rpi-2712-aarch64-with-glibc2.41
+[0m10:48:49.996716 [info ] [MainThread]: Using profiles dir at /root/.dbt
+[0m10:48:49.997474 [info ] [MainThread]: Using profiles.yml file at /root/.dbt/profiles.yml
+[0m10:48:49.997914 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m10:48:49.998528 [info ] [MainThread]: adapter type: postgres
+[0m10:48:49.998892 [info ] [MainThread]: adapter version: 1.9.1
+[0m10:48:49.999255 [info ] [MainThread]: Configuration:
+[0m10:48:49.999582 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:48:49.999937 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m10:48:50.000342 [info ] [MainThread]: Required dependencies:
+[0m10:48:50.000779 [debug] [MainThread]: Executing "git --help"
+[0m10:48:50.001804 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m10:48:50.002236 [info ] [MainThread]: Connection:
+[0m10:48:50.002904 [info ] [MainThread]:   host: postgres
+[0m10:48:50.003277 [info ] [MainThread]:   port: 5432
+[0m10:48:50.003961 [info ] [MainThread]:   user: root
+[0m10:48:50.004401 [info ] [MainThread]:   database: weather_data
+[0m10:48:50.004764 [info ] [MainThread]:   schema: dev
+[0m10:48:50.005078 [info ] [MainThread]:   connect_timeout: 10
+[0m10:48:50.005412 [info ] [MainThread]:   role: None
+[0m10:48:50.005737 [info ] [MainThread]:   search_path: None
+[0m10:48:50.006096 [info ] [MainThread]:   keepalives_idle: 0
+[0m10:48:50.006718 [info ] [MainThread]:   sslmode: None
+[0m10:48:50.007031 [info ] [MainThread]:   sslcert: None
+[0m10:48:50.007331 [info ] [MainThread]:   sslkey: None
+[0m10:48:50.008149 [info ] [MainThread]:   sslrootcert: None
+[0m10:48:50.008512 [info ] [MainThread]:   application_name: dbt
+[0m10:48:50.008775 [info ] [MainThread]:   retries: 1
+[0m10:48:50.009190 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m10:48:50.080568 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m10:48:50.112079 [debug] [MainThread]: Using postgres connection "debug"
+[0m10:48:50.112611 [debug] [MainThread]: On debug: select 1 as id
+[0m10:48:50.112888 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:48:50.127927 [debug] [MainThread]: SQL status: SELECT 1 in 0.015 seconds
+[0m10:48:50.129173 [debug] [MainThread]: On debug: Close
+[0m10:48:50.129593 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m10:48:50.130051 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m10:48:50.130488 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </usr/app/dbt_project.yml> not found
+
+[0m10:48:50.130854 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m10:48:50.132230 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.2631761, "process_in_blocks": "6536", "process_kernel_time": 0.148509, "process_mem_max_rss": "117936", "process_out_blocks": "64", "process_user_time": 1.69782}
+[0m10:48:50.132946 [debug] [MainThread]: Command `dbt debug` failed at 10:48:50.132710 after 0.26 seconds
+[0m10:48:50.133332 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:48:50.133672 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff74aa0810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff7ae68690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff7463aad0>]}
+[0m10:48:50.134063 [debug] [MainThread]: Flushing usage events
+[0m10:48:51.609728 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:28:09.446492 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffecacc0650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffecafd0210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffecacc0310>]}
+
+
+============================== 20:28:09.451358 | 71c1031f-6187-48e6-a123-09df174c8094 ==============================
+[0m20:28:09.451358 [info ] [MainThread]: Running with dbt=1.9.10
+[0m20:28:09.452025 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'log_path': 'logs', 'log_format': 'default', 'log_cache_events': 'False', 'cache_selected_only': 'False', 'profiles_dir': '/root/.dbt', 'invocation_command': 'dbt deps', 'warn_error': 'None', 'use_colors': 'True', 'introspect': 'True', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'fail_fast': 'False', 'debug': 'False', 'target_path': 'None', 'version_check': 'True', 'quiet': 'False', 'no_print': 'None', 'indirect_selection': 'eager', 'static_parser': 'True', 'partial_parse': 'True'}
+[0m20:28:09.453002 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /usr/app/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m20:28:09.454715 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": false, "command_wall_clock_time": 0.06597966, "process_in_blocks": "52280", "process_kernel_time": 0.208303, "process_mem_max_rss": "100160", "process_out_blocks": "32", "process_user_time": 1.507136}
+[0m20:28:09.455264 [debug] [MainThread]: Command `dbt deps` failed at 20:28:09.455143 after 0.07 seconds
+[0m20:28:09.455657 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffecacd16d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffecfd5d610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffecb7df3d0>]}
+[0m20:28:09.456061 [debug] [MainThread]: Flushing usage events
+[0m20:28:10.959369 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:28:35.792911 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff5aa309d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff5aa1fd90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff5aa30550>]}
+
+
+============================== 20:28:35.797443 | ad1e868f-6755-4b37-900e-65ae1cd873b5 ==============================
+[0m20:28:35.797443 [info ] [MainThread]: Running with dbt=1.9.10
+[0m20:28:35.798202 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'version_check': 'True', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'fail_fast': 'False', 'warn_error': 'None', 'empty': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'log_format': 'default', 'no_print': 'None', 'log_cache_events': 'False', 'printer_width': '80', 'target_path': 'None', 'profiles_dir': '/root/.dbt', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'use_experimental_parser': 'False', 'static_parser': 'True', 'cache_selected_only': 'False', 'quiet': 'False', 'log_path': 'logs'}
+[0m20:28:35.812862 [info ] [MainThread]: dbt version: 1.9.10
+[0m20:28:35.813487 [info ] [MainThread]: python version: 3.11.15
+[0m20:28:35.813977 [info ] [MainThread]: python path: /usr/local/bin/python3.11
+[0m20:28:35.814361 [info ] [MainThread]: os info: Linux-6.12.75+rpt-rpi-2712-aarch64-with-glibc2.41
+[0m20:28:35.883124 [info ] [MainThread]: Using profiles dir at /root/.dbt
+[0m20:28:35.883900 [info ] [MainThread]: Using profiles.yml file at /root/.dbt/profiles.yml
+[0m20:28:35.884383 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m20:28:35.884869 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m20:28:35.886467 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.15141094, "process_in_blocks": "33280", "process_kernel_time": 0.150813, "process_mem_max_rss": "106848", "process_out_blocks": "32", "process_user_time": 1.699711}
+[0m20:28:35.886986 [debug] [MainThread]: Command `dbt debug` failed at 20:28:35.886871 after 0.15 seconds
+[0m20:28:35.887351 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff5aa30550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff5aa30d50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fff5a938690>]}
+[0m20:28:35.887741 [debug] [MainThread]: Flushing usage events
+[0m20:28:37.736668 [debug] [MainThread]: An error was encountered while trying to flush usage events

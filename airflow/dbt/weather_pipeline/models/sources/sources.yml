@@ -1,0 +1,77 @@
+version: 2
+
+sources:
+  - name: dev
+    description: "Raw weather data ingested from Open-Meteo API"
+    database: weather_data
+    schema: dev
+    tables:
+      - name: open_weather_data
+        description: "Current weather observations"
+        columns:
+          - name: id
+            description: "Unique identifier for the record"
+            tests:
+              - unique
+              - not_null
+          - name: city_name
+            description: "Name of the city for which weather data was collected"
+            tests:
+              - not_null
+          - name: location_latitude
+            description: "Latitude of the location"
+          - name: location_longitude
+            description: "Longitude of the location"
+          - name: temperature_2m
+            description: "Temperature at 2 meters above ground in Celsius"
+          - name: wind_speed_10m
+            description: "Wind speed at 10 meters above ground in km/h"
+          - name: relative_humidity_2m
+            description: "Relative humidity at 2 meters above ground in %"
+          - name: weather_code
+            description: "WMO Weather interpretation code"
+          - name: observation_time
+            description: "UTC time of the weather observation"
+            tests:
+              - not_null
+          - name: fetch_timestamp
+            description: "UTC timestamp when the data was fetched from API"
+          - name: inserted_at
+            description: "Timestamp when the record was inserted into database"
+          - name: raw_data
+            description: "Raw JSON data from the API response"
+
+      - name: raw_weather_hourly
+        description: "Hourly weather forecasts and observations"
+        columns:
+          - name: id
+            description: "Unique identifier for the record"
+            tests:
+              - unique
+              - not_null
+          - name: city_name
+            description: "Name of the city for which weather data was collected"
+            tests:
+              - not_null
+          - name: location_latitude
+            description: "Latitude of the location"
+          - name: location_longitude
+            description: "Longitude of the location"
+          - name: temperature_2m
+            description: "Hourly temperature at 2 meters above ground in Celsius"
+          - name: wind_speed_10m
+            description: "Hourly wind speed at 10 meters above ground in km/h"
+          - name: relative_humidity_2m
+            description: "Hourly relative humidity at 2 meters above ground in %"
+          - name: weather_code
+            description: "WMO Weather interpretation code for the hour"
+          - name: observation_time
+            description: "UTC time of the hourly observation"
+            tests:
+              - not_null
+          - name: fetch_timestamp
+            description: "UTC timestamp when the data was fetched from API"
+          - name: inserted_at
+            description: "Timestamp when the record was inserted into database"
+          - name: raw_data
+            description: "Raw JSON data from the API response"
